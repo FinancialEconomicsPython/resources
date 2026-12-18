@@ -9,8 +9,8 @@
 | 03 | 포트폴리오 이론: 평균-분산 분석 | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/FinancialEconomicsPython/book/blob/main/chapters/FE03_MeanVariance.ipynb) |
 | 04 | 자본자산 가격결정모형(CAPM)  | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/FinancialEconomicsPython/book/blob/main/chapters/FE04_CAPM.ipynb) |
 | 05 | 다요인 모형 | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/FinancialEconomicsPython/book/blob/main/chapters/FE05_multifactors.ipynb) |
-| 06 | 주식 프리미엄 퍼즐 | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/FinancialEconomicsPython/book/blob/main/chapters/FF06_EquityPremium.ipynb) |
-| 07 | 효율적 시장 가설 | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/FinancialEconomicsPython/book/blob/main/chapters/FF07_EfficientMarket.ipynb) |
+| 06 | 주식 프리미엄 퍼즐 | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/FinancialEconomicsPython/book/blob/main/chapters/FE06_EquityPremium.ipynb) |
+| 07 | 효율적 시장 가설 | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/FinancialEconomicsPython/book/blob/main/chapters/FE07_EfficientMarket.ipynb) |
 | 08 | 채권 가격 및 수익률의 결정 | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/FinancialEconomicsPython/book/blob/main/chapters/FE08_Bond.ipynb) |
 | 09 | 이자율의 기간별 구조 | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/FinancialEconomicsPython/book/blob/main/chapters/FE09_YieldCurve.ipynb) |
 | 10 | 금융시장 구조의 경제학적 이해 | 해당 사항 없음 |
